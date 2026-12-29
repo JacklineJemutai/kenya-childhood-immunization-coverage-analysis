@@ -13,12 +13,12 @@ This project investigates factors associated with immunization coverage among ch
 
 The study uses statistical analysis to examine the relationship between these factors and immunization status, with the aim of identifying factors associated with incomplete immunization and contributing to evidence-based efforts to improve coverage in Kenya.
 
-##Research Objectives
-###Main objective
+## Research Objectives
+### Main objective
 
 To identify and analyze factors influencing low immunization coverage among children aged 12–23 months in Kenya.
 
-###Specific Objectives
+### Specific Objectives
 
 1. To investigate maternal factors affecting immunization coverage among children aged 12–23 months in Kenya.
 2. To investigate the impact of geographic accessibility on immunization rates among children aged 12–23 months in Kenya.
