@@ -4,3 +4,12 @@ Statistical analysis of maternal, geographic and cultural factors associated wit
 # Factors Influencing Low Immunization Coverage Among Children Aged 12–23 Months in Kenya Using KDHS Data
 
 ## Project Overview
+## Project Overview
+
+Childhood immunization is one of the most important public health interventions for preventing infectious diseases and reducing childhood mortality. Despite efforts by the Kenyan government to make vaccines accessible, including providing most routine vaccines free of charge, immunization coverage remains a public health concern, with disparities across geographic regions and population groups.
+
+Children do not choose whether they are immunized, yet they bear the consequences of missed vaccinations. Understanding why some children receive the recommended vaccines while others do not is therefore essential in identifying gaps in access and informing more effective public health interventions.
+
+This project investigates factors associated with immunization coverage among children aged 12–23 months in Kenya using data from the 2022 Kenya Demographic and Health Survey (KDHS). It focuses on three broad areas: maternal factors, geographic accessibility to healthcare services and cultural factors, particularly religion and ethnicity.
+
+The study uses statistical analysis to examine the relationship between these factors and immunization status, with the aim of identifying factors associated with incomplete immunization and contributing to evidence-based efforts to improve coverage in Kenya.
