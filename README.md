@@ -162,7 +162,7 @@ While **63.6%** of Kenyan children aged 12–23 months in the 2022 KDHS sample a
 
 ## Repository Structure
 
-├── README.md                     # Project overview, methodology, results & visuals
-├── immunization_analysis.R       # Full R script (data cleaning, tables, models, plots)
-├── immunization_pie_chart.png    # Overall immunization coverage chart
-└── odds_ratio_plot.png           # Adjusted odds ratio forest plot (Model 1)
+* [`README.md`](README.md) — Project overview, methodology, results & visuals
+* [`immunization_analysis.R`](immunization_analysis.R) — Full R script (data cleaning, tables, models, plots)
+* [`immunization_pie_chart.png`](immunization_pie_chart.png) — Overall immunization coverage chart
+* [`odds_ratio_plot.png`](odds_ratio_plot.png) — Adjusted odds ratio forest plot (Model 1)
