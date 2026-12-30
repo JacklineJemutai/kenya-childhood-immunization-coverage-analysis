@@ -1,5 +1,5 @@
 # ==============================================================================
-# Project: Determinants of Childhood Immunization Coverage in Kenya (KDHS 2022)
+# Project: Factors Influencing Low Immunization Coverage Among Children Aged 12–23 Months in Kenya Using KDHS Data
 # Author:  Jackline Jemutai
 # Data:    2022 Kenya DHS Birth Recode (KEBR8CFL.DTA)
 #
