@@ -89,3 +89,58 @@ Using Fisher's Exact Test, **maternal education, wealth index, maternal literacy
 | **Maternal Age** | No (*p* = 0.13) | Below 20 yrs (**41%**) vs. Above 20 yrs (**36%**). |
 | **Distance to Facility** | No (*p* = 0.60) | A big problem (**37%**) vs. Not a problem (**36%**). |
 | **Residence** | No (*p* = 0.30) | Urban (**38%**) vs. Rural (**36%**). |
+
+### 3. Multivariable Logistic Regression — Model 1: Maternal & Geographic Factors
+*Predicting the odds of **incomplete / low immunization** (n = 1,922 complete cases).*
+
+| Characteristic | Reference | Adjusted OR | 95% CI | p-value |
+| :--- | :--- | :---: | :---: | :---: |
+| **Maternal Literacy** | Able to read | **2.67** | 2.07, 3.46 | **<0.001** |
+| **Wealth Index** | Higher Wealth | **1.30** | 1.02, 1.66 | **0.037** |
+| **Residence** | Urban | **0.74** | 0.59, 0.91 | **0.006** |
+| **Maternal Age** | Above 20 yrs | 1.35 | 0.98, 1.86 | 0.063 |
+| **Distance to Facility** | Not a problem | 0.86 | 0.69, 1.07 | 0.20 |
+| **Maternal Education** | Secondary & Above | 0.93 | 0.71, 1.21 | 0.60 |
+
+#### Key Findings from Model 1
+* **Maternal literacy is the strongest predictor:** After adjusting for all other maternal and geographic factors, children of mothers who cannot read (or can only read parts of a sentence) have **2.67 times higher odds** of incomplete immunization compared to children of literate mothers (*p* < 0.001).
+* **Household wealth matters:** Children in lower/middle wealth households have **30% higher odds** (AOR = 1.30, *p* = 0.037) of incomplete immunization compared to higher-wealth households.
+* **Education is explained by literacy:** Although maternal education was highly significant on its own (*p* < 0.001 in Table 1), once maternal **literacy** is included in the same model, education drops out (*p* = 0.60)—suggesting that functional literacy, rather than schooling level alone, drives vaccine uptake.
+* **Rural residence appears protective:** Interestingly, after adjusting for wealth and literacy, rural children had **26% lower odds** (AOR = 0.74, *p* = 0.006) of incomplete immunization than urban children—likely reflecting stronger community health worker outreach in rural Kenya compared to underserved urban informal settlements.
+* **Maternal age (borderline):** Children of mothers aged 20 or below showed 35% higher odds of incomplete immunization (AOR = 1.35), though this was borderline (*p* = 0.063).
+
+  ### 4. Multivariable Logistic Regression — Model 2: Cultural Factors
+*Predicting the odds of **incomplete / low immunization** using religion and ethnicity (n = 3,679).*
+*Reference categories: **Catholic** (Religion) and **Embu** (Ethnicity).*
+
+| Predictor | Estimate (β) | Adjusted OR* | p-value | Significant? |
+| :--- | :---: | :---: | :---: | :---: |
+| **Religion (ref: Catholic)** | | | | |
+| Traditionists | 1.53 | **4.62** | **0.004** | Yes |
+| Orthodox | 0.90 | 2.47 | 0.132 | No |
+| No religion / Atheists | 0.43 | 1.54 | 0.145 | No |
+| Islam | 0.18 | 1.19 | 0.258 | No |
+| Other | 0.14 | 1.16 | 0.575 | No |
+| Evangelical churches | -0.06 | 0.94 | 0.589 | No |
+| African Instituted Churches | -0.11 | 0.90 | 0.520 | No |
+| Protestant | -0.15 | 0.86 | 0.167 | No |
+| **Ethnicity (ref: Embu)** | | | | |
+| Somali | 2.55 | **12.75** | **<0.001** | Yes |
+| Maasai | 1.79 | **5.96** | **0.002** | Yes |
+| Other | 1.54 | **4.65** | **0.005** | Yes |
+| Kalenjin | 1.46 | **4.30** | **0.007** | Yes |
+| Kamba | 1.09 | **2.96** | **0.049** | Yes |
+| Mijikenda / Swahili | 1.09 | 2.96 | 0.054 | Borderline |
+| Kikuyu | 0.93 | 2.53 | 0.091 | No |
+| Luo | 0.93 | 2.53 | 0.092 | No |
+| Meru | 0.87 | 2.40 | 0.125 | No |
+| Taita / Taveta | 0.87 | 2.39 | 0.196 | No |
+| Luhya | 0.87 | 2.38 | 0.114 | No |
+| Kisii | 0.77 | 2.15 | 0.179 | No |
+
+*\*Adjusted Odds Ratios calculated as $e^\beta$.*
+
+#### Key Findings from Model 2
+* **Traditionists** had **4.62 times higher odds** of incomplete immunization compared to Catholics (*p* = 0.004).
+* **Islam is confounded by ethnicity:** Although Islam showed high incomplete coverage (57%) in the bivariate table, after adjusting for ethnicity it was **no longer statistically significant** (*p* = 0.258)—suggesting that regional and community-level factors explain much of the gap rather than religion alone.
+* **Strong ethnic disparities:** Compared to Embu (the lowest incomplete rate at 13%), significantly higher odds of incomplete immunization were observed among **Somali** (AOR = **12.75**, *p* < 0.001), **Maasai** (AOR = **5.96**, *p* = 0.002), **Other** (AOR = **4.65**, *p* = 0.005), **Kalenjin** (AOR = **4.30**, *p* = 0.007), and **Kamba** (AOR = **2.96**, *p* = 0.049) communities. *(Note: Small sample size in the Embu reference group contributes to wider confidence intervals.)*
