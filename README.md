@@ -144,3 +144,8 @@ Using Fisher's Exact Test, **maternal education, wealth index, maternal literacy
 * **Traditionists** had **4.62 times higher odds** of incomplete immunization compared to Catholics (*p* = 0.004).
 * **Islam is confounded by ethnicity:** Although Islam showed high incomplete coverage (57%) in the bivariate table, after adjusting for ethnicity it was **no longer statistically significant** (*p* = 0.258)—suggesting that regional and community-level factors explain much of the gap rather than religion alone.
 * **Strong ethnic disparities:** Compared to Embu (the lowest incomplete rate at 13%), significantly higher odds of incomplete immunization were observed among **Somali** (AOR = **12.75**, *p* < 0.001), **Maasai** (AOR = **5.96**, *p* = 0.002), **Other** (AOR = **4.65**, *p* = 0.005), **Kalenjin** (AOR = **4.30**, *p* = 0.007), and **Kamba** (AOR = **2.96**, *p* = 0.049) communities. *(Note: Small sample size in the Embu reference group contributes to wider confidence intervals.)*
+
+### Visualizations
+![Immunization Status Pie Chart](immunization_pie_chart.png)
+
+![Odds Ratio Forest Plot](odds_ratio_plot.png)
