@@ -145,7 +145,24 @@ Using Fisher's Exact Test, **maternal education, wealth index, maternal literacy
 * **Islam is confounded by ethnicity:** Although Islam showed high incomplete coverage (57%) in the bivariate table, after adjusting for ethnicity it was **no longer statistically significant** (*p* = 0.258)—suggesting that regional and community-level factors explain much of the gap rather than religion alone.
 * **Strong ethnic disparities:** Compared to Embu (the lowest incomplete rate at 13%), significantly higher odds of incomplete immunization were observed among **Somali** (AOR = **12.75**, *p* < 0.001), **Maasai** (AOR = **5.96**, *p* = 0.002), **Other** (AOR = **4.65**, *p* = 0.005), **Kalenjin** (AOR = **4.30**, *p* = 0.007), and **Kamba** (AOR = **2.96**, *p* = 0.049) communities. *(Note: Small sample size in the Embu reference group contributes to wider confidence intervals.)*
 
-### Visualizations
-![Immunization Status Pie Chart](immunization_pie_chart.png)
+## Conclusion & Recommendations
 
-![Odds Ratio Forest Plot](odds_ratio_plot.png)
+While **63.6%** of Kenyan children aged 12–23 months in the 2022 KDHS sample are fully immunized, more than **one in three (36.4%)** remain incompletely immunized. Our findings show that **socioeconomic and community-level factors**—especially functional maternal literacy, household wealth, and ethnic/regional context—drive these gaps more strongly than distance to a facility or rural location alone.
+
+### Key Recommendations
+1. **Prioritize accessible, low-literacy health communication:** Because mothers with limited literacy had **2.67 times higher odds** of incomplete immunization (*p* < 0.001), outreach campaigns should rely on visual aids, voice messages, radio, and interpersonal counseling rather than text-heavy pamphlets.
+2. **Target underserved ethnic and regional communities:** Strengthen mobile outreach and community health promoter (CHP) engagement in **Somali, Maasai, Kalenjin, and Kamba** communities, as well as among **Traditionist** households, where incomplete coverage remains disproportionately high.
+3. **Support urban informal settlements:** After adjusting for wealth and literacy, urban children had higher odds of incomplete immunization than rural children (rural AOR = 0.74, *p* = 0.006), pointing to a need for stronger urban outreach and flexible clinic hours.
+4. **Address economic barriers for lower-wealth families:** Lower- and middle-wealth households had **30% higher odds** of incomplete immunization (*p* = 0.037), highlighting the importance of eliminating indirect costs (transport, lost wages) through community-level vaccination drives.
+
+## Limitations & Future Work
+* **Unweighted estimates:** Logistic regression models were run unweighted (`glm()`) to explore relationships within the sample. Future work will incorporate DHS complex survey design weights (`v005`), clusters (`v021`), and strata (`v023`) using the `survey` package (`svyglm()`).
+* **Subsample missingness:** Maternal age (`v447a`) and distance to facility (`v467d`) were only available for 1,922 of the 3,679 children, reducing the sample size for Model 1.
+* **Cross-sectional data:** As a cross-sectional survey, the 2022 KDHS captures associations rather than causal relationships.
+
+## Repository Structure
+
+├── README.md                     # Project overview, methodology, results & visuals
+├── immunization_analysis.R       # Full R script (data cleaning, tables, models, plots)
+├── immunization_pie_chart.png    # Overall immunization coverage chart
+└── odds_ratio_plot.png           # Adjusted odds ratio forest plot (Model 1)
