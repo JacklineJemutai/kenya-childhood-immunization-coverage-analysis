@@ -59,3 +59,10 @@ Data cleaning, recoding, and analysis were performed in **R** (`haven`, `tidyver
    * **OR > 1:** Higher odds of incomplete/low immunization
    * **OR < 1:** Lower odds of incomplete/low immunization (protective factor)
    * **OR = 1:** No association
+
+## Tools & Technologies
+* **Language:** R
+* **Data Handling & Cleaning:** `haven`, `dplyr`, `tidyverse`, `labelled`
+* **Statistical Analysis:** Base R (`glm`, `chisq.test`), `gtsummary`, `table1`
+* **Visualization:** `ggplot2`, Base R graphics
+* **Version Control & Documentation:** Git, GitHub
