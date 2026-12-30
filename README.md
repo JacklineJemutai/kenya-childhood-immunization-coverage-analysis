@@ -23,3 +23,10 @@ To identify and analyze factors influencing low immunization coverage among chil
 1. To investigate maternal factors affecting immunization coverage among children aged 12–23 months in Kenya.
 2. To investigate the impact of geographic accessibility on immunization rates among children aged 12–23 months in Kenya.
 3. To determine how cultural factors (religion and ethnicity) influence immunization coverage among children aged 12–23 months in Kenya.
+
+## Dataset
+- Data source: Kenya Demographic and Health Survey 2022 (KDHS)
+- Study population: Children aged 12–23 months in Kenya
+- Analytical sample: 3,679 children.
+- Study outcome: Immunization coverage, classified as fully vaccinated or not fully vaccinated.
+- Explanatory variables: Maternal characteristics: Maternal age, level of education and literacy, geographic accessibility: Place of residence (urban or rural) and distance to a health facility, and cultural factors: religion and ethnicity.
